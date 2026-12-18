@@ -45,15 +45,60 @@
 
 ## 🚀 Featured Projects
 
-<!-- Replace these with your real projects. Pin your best 6 on your profile too. -->
+## 🚀 Featured Projects
 
-| Project | Description | Tech |
-|---|---|---|
-| 🔹 **Project One** | One line on what it does and why it matters | `Python` `Pandas` |
-| 🔹 **Project Two** | One line on what it does and why it matters | `C++` |
-| 🔹 **Project Three** | One line on what it does and why it matters | `HTML` `CSS` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/LexonPro/careerCompass">🧭 Career Compass</a></h3>
+      <p>AI-powered resume analyzer and career guidance platform with ATS scoring, skill-gap analysis, a personalized roadmap, live job aggregation and an application tracker.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+        <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" />
+      </p>
+      <p><a href="https://github.com/LexonPro/careerCompass">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/LexonPro/nebula">🌌 Nebula</a></h3>
+      <p>Add a one-line description here.</p>
+      <p>Add tech badges here.</p>
+      <p><a href="https://github.com/LexonPro/nebula">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/LexonPro/dataRace">📊 DataRace</a></h3>
+      <p>Add a one-line description here.</p>
+      <p>Add tech badges here.</p>
+      <p><a href="https://github.com/LexonPro/dataRace">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/LexonPro/cropIQ">🌾 CropIQ</a></h3>
+      <p>Add a one-line description here.</p>
+      <p>Add tech badges here.</p>
+      <p><a href="https://github.com/LexonPro/cropIQ">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/LexonPro/portfolioWebsite">🖥️ Portfolio Website</a></h3>
+      <p>Add a one-line description here.</p>
+      <p>Add tech badges here.</p>
+      <p><a href="https://github.com/LexonPro/portfolioWebsite">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/LexonPro/shineGroup">🏢 Shine Group</a></h3>
+      <img src="https://img.shields.io/badge/Freelance-1D9E75?style=flat-square" />
+      <p>Add a one-line description of what you built for the client.</p>
+      <p>Add tech badges here.</p>
+      <p><a href="https://github.com/LexonPro/shineGroup">Code</a></p>
+    </td>
+  </tr>
+</table>
 
----
+<p align="center"><a href="https://github.com/LexonPro?tab=repositories">View all repositories →</a></p>
 
 ## 🎯 Currently Working On
 
