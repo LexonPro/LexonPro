@@ -45,61 +45,81 @@
 
 ## 🚀 Featured Projects
 
-## 🚀 Featured Projects
-
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/LexonPro/dataRace">🏁 DataRace</a></h3>
+      <p><b>Database concurrency bug detection.</b> A developer tool that analyzes SQL transaction execution sequences to detect concurrency issues such as lost updates and inventory overselling, and explains each conflict in plain language.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      </p>
+      <p><a href="https://github.com/LexonPro/dataRace">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/LexonPro/careerCompass">🧭 Career Compass</a></h3>
-      <p>AI-powered resume analyzer and career guidance platform with ATS scoring, skill-gap analysis, a personalized roadmap, live job aggregation and an application tracker.</p>
+      <p><b>Career development platform for students.</b><br>
+      ✅ <b>Built:</b> resume parsing, ATS-compatibility scoring, skill-gap detection and a personalized learning roadmap.<br>
+      🛠️ <b>In progress:</b> discovery of internships and full-time roles from official career pages, with filters for employment type and remote/on-site.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
         <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
         <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" />
       </p>
       <p><a href="https://github.com/LexonPro/careerCompass">Code</a></p>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/LexonPro/smart-crop-advisory-system">🌾 Smart Crop Advisory System</a></h3>
+      <p><b>ML-based crop recommendation.</b> Predicts suitable crops from nitrogen, phosphorus, potassium, temperature, humidity, pH and rainfall using a Random Forest model, served through a FastAPI backend.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+      </p>
+      <p><a href="https://github.com/LexonPro/smart-crop-advisory-system">Code</a></p>
+    </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/LexonPro/nebula">🌌 Nebula</a></h3>
-      <p>Add a one-line description here.</p>
-      <p>Add tech badges here.</p>
-      <p><a href="https://github.com/LexonPro/nebula">Code</a></p>
+      <p><b>Habit tracking and productivity app.</b> A bullet-journal and spreadsheet-inspired tracker for managing routines and daily progress. Local-first storage, with optional email sign-in and Supabase cloud sync across devices.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+        <img src="https://img.shields.io/badge/Zustand-433E38?style=flat-square" />
+        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      </p>
+      <p><a href="https://github.com/LexonPro/nebula">Code</a> · <a href="https://nebula-routine.vercel.app/">Live Demo</a></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LexonPro/dataRace">📊 DataRace</a></h3>
-      <p>Add a one-line description here.</p>
-      <p>Add tech badges here.</p>
-      <p><a href="https://github.com/LexonPro/dataRace">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LexonPro/cropIQ">🌾 CropIQ</a></h3>
-      <p>Add a one-line description here.</p>
-      <p>Add tech badges here.</p>
-      <p><a href="https://github.com/LexonPro/cropIQ">Code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LexonPro/portfolioWebsite">🖥️ Portfolio Website</a></h3>
-      <p>Add a one-line description here.</p>
-      <p>Add tech badges here.</p>
-      <p><a href="https://github.com/LexonPro/portfolioWebsite">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LexonPro/shineGroup">🏢 Shine Group</a></h3>
-      <img src="https://img.shields.io/badge/Freelance-1D9E75?style=flat-square" />
-      <p>Add a one-line description of what you built for the client.</p>
-      <p>Add tech badges here.</p>
-      <p><a href="https://github.com/LexonPro/shineGroup">Code</a></p>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/LexonPro/shineGroup">🏢 Shine Group</a> &nbsp;<img src="https://img.shields.io/badge/Freelance-1D9E75?style=flat-square" /></h3>
+      <p><b>Multi-division enterprise platform</b> for Shine Education, Shine Ventures (solar) and Shine Security Services. Includes an institute directory with course filters, admission inquiry forms, a solar capacity/cost/subsidy calculator, a security service catalog with booking inquiries, and a JWT-secured admin dashboard with inquiry analytics, CRUD and status management, and JSON export.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+        <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+      </p>
+      <p><a href="https://github.com/LexonPro/shineGroup">Code</a> · <a href="https://shine-group.vercel.app/">Live Demo</a></p>
     </td>
   </tr>
 </table>
-
-<p align="center"><a href="https://github.com/LexonPro?tab=repositories">View all repositories →</a></p>
-
 ## 🎯 Currently Working On
 
 | | |
