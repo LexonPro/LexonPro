@@ -88,7 +88,9 @@
 
 ## 📈 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LexonPro&theme=github-dark&hide_border=true&area=true&color=1D9E75&line=1D9E75&point=ffffff" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LexonPro&theme=github_dark" />
+</p>
 
 ---
 
