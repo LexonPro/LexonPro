@@ -47,8 +47,8 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LexonPro/dataRace">🏁 DataRace</a></h3>
+       <td width="50%" valign="top">
+      <h3><a href="https://github.com/LexonPro/dataRace">🏁 DataRace</a> &nbsp;<img src="https://img.shields.io/badge/Status-In_Progress-F59E0B?style=flat-square" /></h3>
       <p><b>Database concurrency bug detection.</b> A developer tool that analyzes SQL transaction execution sequences to detect concurrency issues such as lost updates and inventory overselling, and explains each conflict in plain language.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -120,15 +120,7 @@
     </td>
   </tr>
 </table>
-## 🎯 Currently Working On
 
-| | |
-|---|---|
-| 🧩 **DSA** | Daily problem solving on LeetCode (C++) |
-| 🏗️ **System Design** | Scalability, caching, load balancing, databases |
-| 🤖 **Machine Learning** | Core algorithms and hands-on model building |
-
----
 
 ## 📊 GitHub Statistics
 
